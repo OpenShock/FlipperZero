@@ -11,15 +11,16 @@
   "automergeType": "pr",
   "automergeStrategy": "squash",
   "platformAutomerge": false,
+  "updateNotScheduled": false,
   "packageRules": [
     {
-      "description": "One PR for all GitHub Actions updates",
+      "description": "GitHub Actions: one PR for every action update",
       "matchManagers": ["github-actions"],
       "matchDepTypes": ["action"],
       "groupName": "github-actions"
     },
     {
-      "description": "GitHub Actions digest, patch and minor bumps merge themselves",
+      "description": "GitHub Actions: digest, patch and minor updates merge themselves, majors wait for a human",
       "matchManagers": ["github-actions"],
       "matchDepTypes": ["action"],
       "matchUpdateTypes": ["digest", "pinDigest", "patch", "minor"],
